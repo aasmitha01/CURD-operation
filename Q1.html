@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Management App</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://curd-operations-9e5bd-default-rtdb.asia-southeast1.firebasedatabase.app/"></script>
+    <script src="https://curd-operations-9e5bd-default-rtdb.asia-southeast1.firebasedatabase.app/"></script>
+</head>
+<body>
+
+    <div id="container">
+
+        
+        <div id="sidebar">
+            <h2>Add Book</h2>
+
+            <input id="title" type="text" placeholder="Title">
+            <input id="author" type="text" placeholder="Author">
+            <input id="price" type="number" placeholder="Price">
+            <input id="image" type="text" placeholder="Image URL">
+
+            <button id="addBookBtn">Add Book</button>
+        </div>
+
+    
+        <div id="bookList"></div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
